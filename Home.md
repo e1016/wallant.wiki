@@ -1,5 +1,3 @@
-<h1 align="center">Welcome to the Wallant wiki!</h1>
-
 <p align="center">
   <img src="https://i.imgur.com/M1JFh4j.png" width="200">
 </p>
