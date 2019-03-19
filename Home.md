@@ -9,7 +9,7 @@ Wallant provides persistant, auto-validate, and predictable state container for 
 # Learn about...
 
 
-### 📦 store (soon...)
+### <a href="https://github.com/e1016/wallant/wiki/Store">📦 store →</a>
 All context from store, connect, consume and hooks.
 
 ---

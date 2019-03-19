@@ -1,7 +1,7 @@
 # 📦 store
 ### Creating a store
 
-Create store it's super simple, just instace `Wallant` set a set a `state` and it's all!
+It's super simple, just instace `Wallant` set a `state` and it's all!
 
 ```js
 import Wallant from 'wallant'
@@ -104,9 +104,9 @@ class MyComponent extends Component {
 
 ### Lifecycle store
 
-Store has some hooks for know store state, but it's closed related with <a href="#">📬 state →</a>
+Store has some hooks for know store state, but it's closed related with <a href="https://github.com/e1016/wallant/wiki/State">📬 state →</a>
 
 ---
 
-## <a href="#">Next page → 📬 state</a>
+## <a href="https://github.com/e1016/wallant/wiki/State">Next page → 📬 state</a>
 _About data, how mutate, and how consume_
