@@ -24,7 +24,7 @@ Wallant it's focus on plug and play, and unplug, store has a method named `use` 
 import store from './store'
 
 class App extends Component {
-  componentDidMount () {
+  componentDidMount () || constructor () {
     // store take component for
     // dispatch updates when state
     // change
@@ -33,7 +33,7 @@ class App extends Component {
 }
 ```
 
-In fact from this to end store will control Reactivity in Component, btw, you can use `PureComponent` instead `Component`, except in `App`.
+In fact from this to end store will control Reactivity in Component, btw, you can use `PureComponent` instead `Component`.
 
 ```js
 import React, { PureComponent } from 'react'
