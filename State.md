@@ -56,4 +56,4 @@ store.ss(state => {
 })
 ```
 
-It's recomendable  update state [using actions](#actions-soon)
+It's recomendable  update state [using actions](https://github.com/e1016/wallant/wiki/Actions)
