@@ -28,7 +28,7 @@ state = {
   count: 0
 }
 
-[store|state].setState({
+[store|Component].setState({
   count: count + 1
 })
 
