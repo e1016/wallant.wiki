@@ -2,7 +2,7 @@
 
 ### create actions
 
-redine a actions node in Wallant instance
+define an actions node in Wallant instance
 
 ```js
 import Wallant from 'wallant'
