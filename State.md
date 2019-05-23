@@ -24,7 +24,11 @@ state can be updated from [actions (recomended)](https://github.com/e1016/wallan
 
 ```js
 // ss === setState => true
-store.setState({
+state = {
+  count: 0
+}
+
+[store|state].setState({
   count: count + 1
 })
 
