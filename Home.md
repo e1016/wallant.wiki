@@ -65,6 +65,7 @@ const store = new Wallant({
   }
 })
 
+export default store
 ```
 
 ```js
