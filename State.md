@@ -20,7 +20,7 @@ class MyComponent {
 
 ### Update state `setState`
 
-state can be updated from [actions (recomended)](#next), or using a simple `setState` method (we can use `ss` method too, it's a shorthand for `setState`), **WARNING** in different with React `Component.setState` wallant method is **synchronous**, that means you can update state and use it immediately after that. Ex:
+state can be updated from [actions (recomended)](https://github.com/e1016/wallant/wiki/Actions), or using a simple `setState` method (we can use `ss` method too, it's a shorthand for `setState`), **WARNING** in different with React `Component.setState` wallant method is **synchronous**, that means you can update state and use it immediately after that. Ex:
 
 ```js
 // ss === setState => true
